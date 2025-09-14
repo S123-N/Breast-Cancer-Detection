@@ -1,2 +1,1 @@
-# Breast-Cancer-Detection
-Breast Cancer Detection using Machine Learning
+Machine learning models are being used to detect and diagnose many diseases. Recently the use of machine learning algorithms has showed very promising results in terms of disease detection. In this project, we use many algorithms to understand the Wisconsin dataset, which has information relating to the nuclei of cells extracted from breast cancer tumours, and to identify whether the tumour is malignant or benign based on the other features. As it is a matter of detecting human diseases, we also need to consider whether the application of machine learning algorithm is ethically acceptable way to detect human disease based on its detection accuracy.
